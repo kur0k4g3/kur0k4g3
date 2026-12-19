@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://kur0k4g3.lol"><img src="https://img.shields.io/badge/kur0k4g3.lol-8b0000?style=for-the-badge&labelColor=1c0000&logo=googlechrome&logoColor=ff1a1a" alt="kur0k4g3.lol"/></a>
-  <img src="https://img.shields.io/github/followers/0xhel?style=for-the-badge&logo=github&logoColor=ff1a1a&labelColor=1c0000&color=4a0000" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/0xhel?style=for-the-badge&logo=github&logoColor=ff1a1a&labelColor=1c0000&color=5c0000" alt="Stars"/>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=0xhel.0xhel&style=for-the-badge&color=5c0000" alt="Visitors"/>
+  <img src="https://img.shields.io/github/followers/kur0k4g3?style=for-the-badge&logo=github&logoColor=ff1a1a&labelColor=1c0000&color=4a0000" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/kur0k4g3?style=for-the-badge&logo=github&logoColor=ff1a1a&labelColor=1c0000&color=5c0000" alt="Stars"/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=kur0k4g3.kur0k4g3&style=for-the-badge&color=5c0000" alt="Visitors"/>
 </p>
 
 <p align="center">
@@ -200,25 +200,25 @@
 <h2 align="center">Stats</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=0xhel&show_icons=true&count_private=true&hide_border=false&border_color=5c0000&border_radius=10&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7&icon_color=ff2a2a" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=0xhel&layout=compact&hide_border=false&border_color=5c0000&border_radius=10&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7" alt="top langs"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kur0k4g3&show_icons=true&count_private=true&hide_border=false&border_color=5c0000&border_radius=10&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7&icon_color=ff2a2a" alt="stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=kur0k4g3&layout=compact&hide_border=false&border_color=5c0000&border_radius=10&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7" alt="top langs"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xhel&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7&icon_color=ff2a2a&border_color=5c0000" alt="profile summary"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kur0k4g3&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7&icon_color=ff2a2a&border_color=5c0000" alt="profile summary"/>
 </p>
 
 <p align="center">
-  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0xhel&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7&icon_color=ff2a2a&border_color=5c0000" alt="most used languages"/>
-  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=0xhel&utcOffset=2&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7&icon_color=ff2a2a&border_color=5c0000" alt="productive time"/>
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kur0k4g3&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7&icon_color=ff2a2a&border_color=5c0000" alt="most used languages"/>
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kur0k4g3&utcOffset=2&bg_color=0d0000&title_color=ff1a1a&text_color=d9ccc7&icon_color=ff2a2a&border_color=5c0000" alt="productive time"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=0xhel&hide_border=false&border=5C0000&border_radius=10&background=0D0000&stroke=5C0000&ring=FF1A1A&fire=FF1A1A&currStreakNum=D9CCC7&sideNums=D9CCC7&currStreakLabel=FF1A1A&sideLabels=D9CCC7&dates=8E8380" alt="streak stats"/>
+  <img src="https://streak-stats.demolab.com?user=kur0k4g3&hide_border=false&border=5C0000&border_radius=10&background=0D0000&stroke=5C0000&ring=FF1A1A&fire=FF1A1A&currStreakNum=D9CCC7&sideNums=D9CCC7&currStreakLabel=FF1A1A&sideLabels=D9CCC7&dates=8E8380" alt="streak stats"/>
 </p>
 
 <p align="center">
-  <img src="https://github-activity-graph.vercel.app/graph?username=0xhel&bg_color=0d0000&color=d9ccc7&line=ff1a1a&point=d9ccc7&area_color=5c0000&title_color=ff1a1a&area=true&hide_border=false&border_color=5c0000" alt="activity graph"/>
+  <img src="https://github-activity-graph.vercel.app/graph?username=kur0k4g3&bg_color=0d0000&color=d9ccc7&line=ff1a1a&point=d9ccc7&area_color=5c0000&title_color=ff1a1a&area=true&hide_border=false&border_color=5c0000" alt="activity graph"/>
 </p>
 
 ---
@@ -226,7 +226,7 @@
 <table>
   <tr>
     <td width="60%" align="center">
-      <img src="https://raw.githubusercontent.com/0xhel/0xhel/main/assets/github.png" alt="Arch Linux rice" width="600"/>
+      <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/github.png" alt="Arch Linux rice" width="600"/>
     </td>
     <td width="40%" align="center" valign="middle">
       <h2>My rice</h2>
@@ -251,7 +251,7 @@
         <img src="https://img.shields.io/badge/Spotify-playlist-8b0000?style=for-the-badge&labelColor=1c0000&logo=spotify&logoColor=ff1a1a" alt="Spotify playlist"/>
       </a>
       <br/><br/>
-      <img src="https://raw.githubusercontent.com/0xhel/0xhel/output/github-snake-dark.svg" alt="Snake eating commits"/>
+      <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/output/github-snake-dark.svg" alt="Snake eating commits"/>
     </td>
   </tr>
 </table>
