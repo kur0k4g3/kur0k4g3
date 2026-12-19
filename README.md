@@ -104,18 +104,13 @@
   <img src="https://img.shields.io/badge/Debian-282828?style=for-the-badge&logo=debian&logoColor=d3869b" alt="Debian"/>
   <img src="https://img.shields.io/badge/Ubuntu-282828?style=for-the-badge&logo=ubuntu&logoColor=d3869b" alt="Ubuntu"/>
   <img src="https://img.shields.io/badge/Red_Hat-282828?style=for-the-badge&logo=redhat&logoColor=d3869b" alt="Red Hat"/>
-  <img src="https://img.shields.io/badge/Windows_Server-282828?style=for-the-badge&logo=windows&logoColor=d3869b" alt="Windows Server"/>
   <img src="https://img.shields.io/badge/macOS-282828?style=for-the-badge&logo=apple&logoColor=d3869b" alt="macOS"/>
-  <img src="https://img.shields.io/badge/Active_Directory-282828?style=for-the-badge&logo=microsoft&logoColor=d3869b" alt="Active Directory"/>
-  <img src="https://img.shields.io/badge/Microsoft_365-282828?style=for-the-badge&logo=microsoft365&logoColor=d3869b" alt="Microsoft 365"/>
   <img src="https://img.shields.io/badge/Nginx-282828?style=for-the-badge&logo=nginx&logoColor=d3869b" alt="Nginx"/>
   <img src="https://img.shields.io/badge/TCP%2FIP-282828?style=for-the-badge&logoColor=d3869b" alt="TCP/IP"/>
   <img src="https://img.shields.io/badge/DNS-282828?style=for-the-badge" alt="DNS"/>
   <img src="https://img.shields.io/badge/DHCP-282828?style=for-the-badge" alt="DHCP"/>
   <img src="https://img.shields.io/badge/VPN-282828?style=for-the-badge" alt="VPN"/>
-  <img src="https://img.shields.io/badge/VLAN-282828?style=for-the-badge" alt="VLAN"/>
   <img src="https://img.shields.io/badge/iptables-282828?style=for-the-badge" alt="iptables"/>
-  <img src="https://img.shields.io/badge/Asterisk_(SIP%2FVoIP)-282828?style=for-the-badge&logo=asterisk&logoColor=d3869b" alt="Asterisk"/>
 </p>
 
 <p align="center"><b>Security</b></p>
@@ -136,7 +131,6 @@
   <img src="https://img.shields.io/badge/GitLab-282828?style=for-the-badge&logo=gitlab&logoColor=fe8019" alt="GitLab"/>
   <img src="https://img.shields.io/badge/Neovim-282828?style=for-the-badge&logo=neovim&logoColor=b8bb26" alt="Neovim"/>
   <img src="https://img.shields.io/badge/Arch_Linux-282828?style=for-the-badge&logo=archlinux&logoColor=83a598" alt="Arch Linux"/>
-  <img src="https://img.shields.io/badge/GLPI-282828?style=for-the-badge&logo=glpi&logoColor=fbf1c7" alt="GLPI"/>
   <img src="https://img.shields.io/badge/Jira-282828?style=for-the-badge&logo=jira&logoColor=83a598" alt="Jira"/>
   <img src="https://img.shields.io/badge/Postman-282828?style=for-the-badge&logo=postman&logoColor=fe8019" alt="Postman"/>
   <img src="https://img.shields.io/badge/Figma-282828?style=for-the-badge&logo=figma&logoColor=fbf1c7" alt="Figma"/>
