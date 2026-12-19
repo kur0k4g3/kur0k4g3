@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/ticker.svg" alt="OWLSEC CTF TEAM, cybersecurity addict, flags are my prey, root is my destiny" width="100%"/>
+</p>
+
+<p align="center">
   <a href="https://kur0k4g3.lol"><img src="https://img.shields.io/badge/kur0k4g3.lol-8b0000?style=for-the-badge&labelColor=1c0000&logo=googlechrome&logoColor=ff1a1a" alt="kur0k4g3.lol"/></a>
   <a href="https://github.com/kur0k4g3?tab=followers"><img src="https://img.shields.io/github/followers/kur0k4g3?style=for-the-badge&logo=github&logoColor=ff1a1a&labelColor=1c0000&color=4a0000" alt="Followers"/></a>
   <a href="https://github.com/kur0k4g3?tab=repositories"><img src="https://img.shields.io/github/stars/kur0k4g3?style=for-the-badge&logo=github&logoColor=ff1a1a&labelColor=1c0000&color=5c0000" alt="Stars"/></a>
@@ -23,16 +27,18 @@
   <img src="https://img.shields.io/badge/Powered_by-Coffee-5c0000?style=for-the-badge&labelColor=1c0000&logo=buymeacoffee&logoColor=d9ccc7" alt="Powered by Coffee"/>
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/divider.svg" width="100%" alt=""/>
+</p>
 
 <table>
   <tr>
-    <td width="55%" align="center" valign="middle">
+    <td width="54%" align="center" valign="middle">
       <a href="https://kur0k4g3.lol">
         <img src="https://kur0k4g3.lol/assets/intro.png" width="420" alt="Have I gone mad? I'm afraid so."/>
       </a>
     </td>
-    <td width="45%" valign="middle">
+    <td width="46%" valign="middle">
       <h2>Enter the site</h2>
       <p>Blood, static, thunder and a laugh in the dark.</p>
       <p>Three clicks. One profile. Questionable sanity.</p>
@@ -43,47 +49,27 @@
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <a href="https://kur0k4g3.lol"><img src="https://kur0k4g3.lol/assets/greygirl.png" width="170" alt="kur0k4g3"/></a>
-    </td>
-    <td width="34%" align="center">
-      <a href="https://kur0k4g3.lol"><img src="https://kur0k4g3.lol/assets/tongue.png" width="170" alt="kur0k4g3"/></a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://kur0k4g3.lol"><img src="https://kur0k4g3.lol/assets/redgirl.png" width="170" alt="kur0k4g3"/></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/divider.svg" width="100%" alt=""/>
+</p>
 
----
+<h2 align="center">About me</h2>
 
-<table>
-  <tr>
-    <td width="64%" valign="top">
-      <h2>About me</h2>
-      <p>
-      Hey, I'm Aldric.<br/><br/>
-      I've been around computers for a while now. I've run IT fleets and servers,
-      done the daily support grind, and kept building things on the side, mostly
-      JavaScript / TypeScript and Node, with some Go and C when I'm in the mood.<br/><br/>
-      I also spent a few years on bug bounty (HackerOne), poking at web apps to see
-      what breaks and writing it up properly.<br/><br/>
-      The rest of the time I'm on Arch, tweaking my setup way more than I probably
-      should, with something playing in the background. And when the night gets dark
-      enough, I feed the thing behind <a href="https://kur0k4g3.lol"><b>kur0k4g3.lol</b></a>.
-      </p>
-    </td>
-    <td width="36%" align="center" valign="middle">
-      <a href="https://kur0k4g3.lol">
-        <img src="https://kur0k4g3.lol/assets/redgirl.png" width="230" alt="kur0k4g3"/>
-      </a>
-    </td>
-  </tr>
-</table>
+Hey, I'm Aldric.
 
----
+I've been around computers for a while now. I've run IT fleets and servers, done the daily support grind, and kept building things on the side, mostly JavaScript / TypeScript and Node, with some Go and C when I'm in the mood.
+
+I also spent a few years on bug bounty (HackerOne), poking at web apps to see what breaks and writing it up properly.
+
+The rest of the time I'm on Arch, tweaking my setup way more than I probably should, with something playing in the background. And when the night gets dark enough, I feed the thing behind [**kur0k4g3.lol**](https://kur0k4g3.lol).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/neofetch.svg" alt="kur0k4g3@arch" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/divider.svg" width="100%" alt=""/>
+</p>
 
 <p align="center">
   <img src="https://kur0k4g3.lol/assets/ERROR666.png" width="320" alt="ERROR 666"/>
@@ -113,17 +99,17 @@
   </tr>
 </table>
 
-```bash
-root@chaos:~# ./destroy_my_sanity.sh
-[+] sanity ............. destroyed
-[+] flags .............. captured
-[+] root ............... obtained
-[!] sleep schedule ..... not found
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/terminal.svg" alt="root@chaos terminal running ./destroy_my_sanity.sh" width="100%"/>
+</p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/divider.svg" width="100%" alt=""/>
+</p>
 
-<h2 align="center">Tech I work with</h2>
+<h2 align="center">Arsenal</h2>
+
+<p align="center"><i>The tools I break things with.</i></p>
 
 <p align="center"><b>Languages</b></p>
 <p align="center">
@@ -223,7 +209,9 @@ root@chaos:~# ./destroy_my_sanity.sh
   <img src="https://img.shields.io/badge/Agile_%2F_Scrum-1c0000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDljY2M3IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgMTJhOSA5IDAgMCAxIDktOSA5Ljc1IDkuNzUgMCAwIDEgNi43NCAyLjc0TDIxIDgiIC8%2BIDxwYXRoIGQ9Ik0yMSAzdjVoLTUiIC8%2BIDxwYXRoIGQ9Ik0yMSAxMmE5IDkgMCAwIDEtOSA5IDkuNzUgOS43NSAwIDAgMS02Ljc0LTIuNzRMMyAxNiIgLz4gPHBhdGggZD0iTTggMTZIM3Y1IiAvPjwvc3ZnPg%3D%3D&logoColor=d9ccc7" alt="Agile / Scrum"/>
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/divider.svg" width="100%" alt=""/>
+</p>
 
 <h2 align="center">Stats</h2>
 
@@ -249,7 +237,9 @@ root@chaos:~# ./destroy_my_sanity.sh
   <img src="https://github-activity-graph.vercel.app/graph?username=kur0k4g3&bg_color=0d0000&color=d9ccc7&line=ff1a1a&point=d9ccc7&area_color=5c0000&title_color=ff1a1a&area=true&hide_border=false&border_color=5c0000" alt="activity graph"/>
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/divider.svg" width="100%" alt=""/>
+</p>
 
 <h2 align="center">The lair</h2>
 
@@ -264,25 +254,18 @@ I use Arch, btw. 💀<br/>
 Half of this README exists just so I could show off the setup.
 </p>
 
----
+<p align="center">
+  <a href="https://open.spotify.com/playlist/0coeFH4hkuHY13CxGMccGi"><img src="https://img.shields.io/badge/Currently_playing-Spotify_playlist-8b0000?style=for-the-badge&labelColor=1c0000&logo=spotify&logoColor=ff1a1a" alt="Spotify playlist"/></a>
+  <a href="https://github.com/kur0k4g3?tab=repositories"><img src="https://img.shields.io/badge/kur0k4g3-labs-5c0000?style=for-the-badge&labelColor=1c0000&logo=github&logoColor=ff1a1a" alt="kur0k4g3 labs"/></a>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <h3>Currently playing</h3>
-      <a href="https://open.spotify.com/playlist/0coeFH4hkuHY13CxGMccGi">
-        <img src="https://img.shields.io/badge/Spotify-playlist-8b0000?style=for-the-badge&labelColor=1c0000&logo=spotify&logoColor=ff1a1a" alt="Spotify playlist"/>
-      </a>
-      <br/><br/>
-      <a href="https://kur0k4g3.lol"><img src="https://kur0k4g3.lol/assets/tongue.png" width="200" alt="kur0k4g3"/></a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/output/github-snake-dark.svg" alt="Snake eating commits"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/output/github-snake-dark.svg" alt="Snake eating commits" width="100%"/>
+</p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kur0k4g3/kur0k4g3/main/assets/divider.svg" width="100%" alt=""/>
+</p>
 
 <p align="center">
   <a href="https://kur0k4g3.lol">
